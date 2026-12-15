@@ -1,0 +1,13 @@
+{
+  "name": "my-telegram",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": {
+    "telegram": "^2.26.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "esbuild-plugins-node-modules-polyfill": "^1.6.0"
+  }
+}
